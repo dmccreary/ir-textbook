@@ -1,6 +1,11 @@
 site_name: Investor Relations Textbook
+site_url: https://dmccreary.github.io/ir-textbook/
+repo_url: https://github.com/dmccreary/ir-textbook
+repo_name: ir-textbook
 theme:
   name: material
+  custom_dir: overrides
+  variant: classic
   favicon: assets/images/IR_favicon.png
   logo: assets/images/IR_favicon.png
   palette:
@@ -24,7 +29,6 @@ theme:
   features:
     - navigation.instant
     - navigation.tracking
-    - navigation.tabs
     - navigation.sections
     - navigation.expand
     - navigation.top
@@ -47,10 +51,40 @@ markdown_extensions:
   - toc:
       permalink: true
 
+# Exclude internal/generator scratch content and prompt files from the
+# built site, search index, and sitemap. The four learning-graph reports
+# and brand-guidelines/visual-templates are author/generator-facing process
+# documentation, not reader content, and are not linked from anywhere else
+# in the book (verified before excluding). glossary-app/README.md is the
+# interactive glossary Vue app's own developer README, not a textbook page --
+# excluding it also resolves an output-path collision with the app's real
+# glossary-app/index.html (MkDocs silently clobbered one with a warning;
+# Zensical hard-errors with "multiple owners" on this exact collision).
+exclude_docs: |
+  **/*image-prompt*.md
+  **/*cover-prompt*.md
+  **/TODO.md
+  brand-guidelines.md
+  visual-templates.md
+  learning-graph/FAQ-CHATBOT-SUMMARY.md
+  learning-graph/faq-quality-report.md
+  learning-graph/glossary-quality-report.md
+  learning-graph/quiz-generation-status.md
+  glossary-app/README.md
+
+# MkDocs-only guard: log a warning when someone previews this book with
+# `mkdocs serve`. MkDocs doesn't rewrite relative <iframe src> paths, so
+# MicroSims embedded from top-level pages show as broken frames there.
+# Zensical never loads `hooks:` entries, and the hook stays silent on
+# `mkdocs build`, so `mkdocs build --strict` is unaffected.
+hooks:
+  - hooks/mkdocs_serve_warning.py
+
 nav:
   - Home: index.md
   - Course Overview: course-description.md
   - Glossary: glossary.md
+  - Interactive Glossary: interactive-glossary.md
   - FAQ: faq.md
   - References: references.md
   - Learning Graph:

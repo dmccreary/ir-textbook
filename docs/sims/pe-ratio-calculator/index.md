@@ -1,7 +1,7 @@
 ---
 title: P/E Ratio Calculator
 description: An interactive MicroSim demonstrating how the Price-to-Earnings (P/E) ratio is calculated and used to evaluate company valuation relative to industry peers.
-image: /sims/pe-ratio-calculator/pe-ratio-calculator.png
+image: sims/pe-ratio-calculator/pe-ratio-calculator.png
 og:image: /sims/pe-ratio-calculator/pe-ratio-calculator.png
 twitter:image: /sims/pe-ratio-calculator/pe-ratio-calculator.png
 social:

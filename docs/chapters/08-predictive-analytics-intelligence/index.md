@@ -1223,4 +1223,4 @@ This chapter covered the following 38 concepts from the learning graph:
 
 **Status**: Chapter 8 content complete.
 
-*Next: [Chapter 9: Personalized and Real-Time Engagement](../09-personalized-real-time-engagement/index.md)*
+*Next: [Chapter 9: Personalized and Real-Time Engagement](../09-personalized-realtime-engagement/index.md)*

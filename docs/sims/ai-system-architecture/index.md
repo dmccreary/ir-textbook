@@ -1,7 +1,7 @@
 ---
 title: AI System Architecture
 description: Interactive visualization of modern agentic AI system architecture using the Model Context Protocol (MCP) for secure enterprise AI applications in investor relations.
-image: /sims/ai-system-architecture/ai-system-architecture.png
+image: sims/ai-system-architecture/ai-system-architecture.png
 og:image: /sims/ai-system-architecture/ai-system-architecture.png
 twitter:image: /sims/ai-system-architecture/ai-system-architecture.png
 social:

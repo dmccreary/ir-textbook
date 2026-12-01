@@ -1,7 +1,7 @@
 ---
 title: Investor Network Map
 description: An interactive network visualization showing the relationships between different types of investors and their connections to public companies in capital markets.
-image: /sims/investor-network-map/investor-network-map.png
+image: sims/investor-network-map/investor-network-map.png
 og:image: /sims/investor-network-map/investor-network-map.png
 twitter:image: /sims/investor-network-map/investor-network-map.png
 social:

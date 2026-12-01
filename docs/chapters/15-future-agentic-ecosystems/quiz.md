@@ -268,7 +268,7 @@ After completing this quiz:
 
 1. Review the [Chapter Summary](index.md#summary) to reinforce transformation implementation concepts
 2. Work through the [Chapter Exercises](index.md#exercises) for hands-on transformation planning practice
-3. Review the [Course Summary](../../conclusion.md) to integrate learning across all chapters
+3. Review the Course Summary to integrate learning across all chapters (coming soon)
 
 
 

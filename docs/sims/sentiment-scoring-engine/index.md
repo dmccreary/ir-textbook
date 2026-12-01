@@ -1,7 +1,7 @@
 ---
 title: Sentiment Scoring Engine
 description: An interactive MicroSim demonstrating how sentiment analysis works on financial text using lexicon-based scoring methods inspired by the Loughran-McDonald dictionary.
-image: /sims/sentiment-scoring-engine/sentiment-scoring-engine.png
+image: sims/sentiment-scoring-engine/sentiment-scoring-engine.png
 og:image: /sims/sentiment-scoring-engine/sentiment-scoring-engine.png
 twitter:image: /sims/sentiment-scoring-engine/sentiment-scoring-engine.png
 social:

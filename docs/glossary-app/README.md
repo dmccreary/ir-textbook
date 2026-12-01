@@ -102,7 +102,7 @@ This script:
 
 ## Integration with MkDocs
 
-The glossary is embedded in MkDocs via `docs/glossary-app.md`:
+The glossary is embedded in MkDocs via `docs/interactive-glossary.md`:
 
 ```markdown
 <iframe src="glossary-app/index.html" width="100%" height="900px" ...></iframe>

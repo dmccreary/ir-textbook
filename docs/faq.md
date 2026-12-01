@@ -617,7 +617,7 @@ The Model Context Protocol (MCP) is an emerging standard for secure AI integrati
 
 MCP creates a compliance-friendly architecture for agentic AI systems that need to access sensitive corporate data while maintaining security and regulatory controls.
 
-See [Chapter 9: Agentic AI Systems and MCP](chapters/09-agentic-ai-systems-mcp/index.md) for detailed coverage (coming soon).
+See [Chapter 10: Agentic AI Systems and MCP](chapters/10-agentic-ai-systems-mcp/index.md) for detailed coverage.
 
 ### What are Agentic AI Systems?
 
@@ -680,7 +680,7 @@ Algorithmic trading—computer-driven trading strategies executing based on pred
 
 Understanding algo trading dynamics helps IR teams optimize disclosure strategy for both human and machine audiences.
 
-See [Chapter 8: Algorithmic Trading and Market Microstructure](chapters/08-algorithmic-trading-microstructure/index.md) for detailed coverage (coming soon).
+A dedicated chapter on Algorithmic Trading and Market Microstructure is planned but not yet written (coming soon).
 
 ### How do I create an AI-enhanced dashboard for IR?
 
