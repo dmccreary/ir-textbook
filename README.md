@@ -3,6 +3,7 @@
 An intelligent textbook for executive leaders navigating AI-powered investor relations modernization.
 
 [![MkDocs Material](https://img.shields.io/badge/MkDocs-Material-blue)](https://squidfunk.github.io/mkdocs-material/)
+[![Zensical](https://img.shields.io/badge/Also%20builds%20with-Zensical-1a1a2e)](https://zensical.org)
 [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
 ## Overview
@@ -97,9 +98,11 @@ cd ir-textbook
 
 # Install MkDocs and dependencies
 pip install mkdocs-material
+pip install zensical          # also builds with Zensical, the Rust-based successor to MkDocs
 
 # Serve locally
 mkdocs serve
+# or: zensical serve
 ```
 
 Visit `http://127.0.0.1:8000` in your browser.
@@ -108,14 +111,20 @@ Visit `http://127.0.0.1:8000` in your browser.
 
 ```bash
 mkdocs build
+# or: zensical build -s
 ```
 
 The static site will be generated in the `site/` directory.
+
+Every push to `main` builds and deploys automatically via
+[`.github/workflows/docs.yml`](.github/workflows/docs.yml) (GitHub Actions →
+GitHub Pages). There is no manual deploy step.
 
 ## Technology Stack
 
 - **[MkDocs](https://www.mkdocs.org/)** – Static site generator
 - **[Material for MkDocs](https://squidfunk.github.io/mkdocs-material/)** – Modern documentation theme
+- **[Zensical](https://zensical.org)** — the Rust-based successor to MkDocs, built by the Material for MkDocs team, which this project also builds with
 - **[p5.js](https://p5js.org/)** – Interactive MicroSim simulations
 - **Custom CSS** – Anthropic brand guidelines styling
 
